@@ -8,6 +8,7 @@ It is not a substitute for the canonical source-code repository.
 
 - [Architecture](docs/ARCHITECTURE.md) — agreed system direction and open design questions.
 - [Development roadmap](docs/ROADMAP.md) — staged implementation plan and exit criteria.
+- [Workspace status](docs/STATUS.md) — what has actually been inspected and verified.
 
 ## Important distinction
 
